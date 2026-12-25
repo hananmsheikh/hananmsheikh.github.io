@@ -109,3 +109,21 @@ body.dark footer a,
 body.dark section > a { color: #f9a8d4; }
 
 section > a { color: var(--main); }
+
+#choices { text-align: right; }
+
+#choices button,
+#next-btn {
+  background: var(--main);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  margin: 0.25rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+#choices button { font-size: 1.5rem; }
+
+#result { min-height: 1.8em; }
